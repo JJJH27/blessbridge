@@ -1,0 +1,89 @@
+{
+  "byPairKey": {
+    "797966:0xe0c0bb4e9d342b9a75bd9892ef46132bb7d626b8:0x2991aaf65cee578a0e6d05c22b9dd6bc6c25b19adf0b8558a841f3237d65b16e": [
+      {
+        "txHash": "0x7506f2db2ff3b82a4f1734c68a4d043f86d6f04ee34a26bad06c0c1fbd1d0cce",
+        "logIndex": 5,
+        "orderId": "2",
+        "pairIdHex": "0x2991aaf65cee578a0e6d05c22b9dd6bc6c25b19adf0b8558a841f3237d65b16e",
+        "taker": "0x593e51Ee076061F94665cDa85489C30dC2F8BFCF",
+        "maker": "0x3a3cE7A162A37132ED646dea650180AEA7846DF1",
+        "side": "buy",
+        "priceFormatted": "0.94",
+        "baseAmountFormatted": "6.0",
+        "quoteAmountFormatted": "5.64",
+        "buyFeeFormatted": "0.006",
+        "sellFeeFormatted": "0.00564",
+        "blockNumber": 140320,
+        "timestamp": 1797080940000
+      },
+      {
+        "txHash": "0x7506f2db2ff3b82a4f1734c68a4d043f86d6f04ee34a26bad06c0c1fbd1d0cce",
+        "logIndex": 2,
+        "orderId": "3",
+        "pairIdHex": "0x2991aaf65cee578a0e6d05c22b9dd6bc6c25b19adf0b8558a841f3237d65b16e",
+        "taker": "0x593e51Ee076061F94665cDa85489C30dC2F8BFCF",
+        "maker": "0x34969AD6859966048378D61b758569f5D4fa5E4b",
+        "side": "buy",
+        "priceFormatted": "0.9",
+        "baseAmountFormatted": "4.0",
+        "quoteAmountFormatted": "3.6",
+        "buyFeeFormatted": "0.004",
+        "sellFeeFormatted": "0.0036",
+        "blockNumber": 140320,
+        "timestamp": 1797080940000
+      },
+      {
+        "txHash": "0xaea0c1acd06c8d446fce6ec81c842ac9c722f9d939e3d166646ee021fe4f76ea",
+        "logIndex": 2,
+        "orderId": "2",
+        "pairIdHex": "0x2991aaf65cee578a0e6d05c22b9dd6bc6c25b19adf0b8558a841f3237d65b16e",
+        "taker": "0x34969AD6859966048378D61b758569f5D4fa5E4b",
+        "maker": "0x3a3cE7A162A37132ED646dea650180AEA7846DF1",
+        "side": "buy",
+        "priceFormatted": "0.94",
+        "baseAmountFormatted": "10.0",
+        "quoteAmountFormatted": "9.4",
+        "buyFeeFormatted": "0.01",
+        "sellFeeFormatted": "0.0094",
+        "blockNumber": 140246,
+        "timestamp": 1797080135000
+      },
+      {
+        "txHash": "0xca668587ebb0e1292ff605842315880a4e0d8a5d871c3c2159f27556526eb23d",
+        "logIndex": 2,
+        "orderId": "2",
+        "pairIdHex": "0x2991aaf65cee578a0e6d05c22b9dd6bc6c25b19adf0b8558a841f3237d65b16e",
+        "taker": "0x34969AD6859966048378D61b758569f5D4fa5E4b",
+        "maker": "0x3a3cE7A162A37132ED646dea650180AEA7846DF1",
+        "side": "buy",
+        "priceFormatted": "0.94",
+        "baseAmountFormatted": "5.0",
+        "quoteAmountFormatted": "4.7",
+        "buyFeeFormatted": "0.005",
+        "sellFeeFormatted": "0.0047",
+        "blockNumber": 140242,
+        "timestamp": 1797080091000
+      }
+    ],
+    "2:0xb8ca136847d45bf143a9036089816259a69ea144:0xe26001ea6d3c917cef09094d999726932c02d68706aee7d0560c6ee5cd6dd44f": [
+      {
+        "txHash": "0xf2e2dd5874e1c7c23dd68b4af4106b52f60c387ec0d54c8e2a6da6e8d762f308",
+        "logIndex": 2,
+        "orderId": "4",
+        "pairIdHex": "0xe26001ea6d3c917cef09094d999726932c02d68706aee7d0560c6ee5cd6dd44f",
+        "taker": "0x51Ee9e151E6D66c1d04Af96F92C6bF4a8aa9aC55",
+        "maker": "0x3a3cE7A162A37132ED646dea650180AEA7846DF1",
+        "side": "buy",
+        "priceFormatted": "0.08",
+        "baseAmountFormatted": "10.0",
+        "quoteAmountFormatted": "0.8",
+        "buyFeeFormatted": "0.01",
+        "sellFeeFormatted": "0.0008",
+        "blockNumber": 12820215,
+        "timestamp": 1797089077000
+      }
+    ]
+  },
+  "updatedAt": "2026-12-12T15:26:33.900Z"
+}

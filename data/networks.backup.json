@@ -1,0 +1,290 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-10T12:29:51.192Z",
+  "integrityAlgorithm": "HMAC-SHA256",
+  "integrityMac": "6b5564873583e0b7b529080bb9c041e5b2d707e32a6782c32a861c6395c734be",
+  "networks": [
+    {
+      "id": "ethereum-mainnet",
+      "name": "Ethereum Mainnet",
+      "shortName": "Ethereum",
+      "chainId": 1,
+      "rpcUrl": "https://ethereum-rpc.publicnode.com",
+      "explorerUrl": "https://etherscan.io",
+      "nativeCurrency": {
+        "name": "Ether",
+        "symbol": "ETH",
+        "decimals": 18
+      },
+      "bridgeVaultAddress": "",
+      "wrappedTokenSupport": true,
+      "isTestnet": false,
+      "active": true,
+      "updatedAt": "2026-11-23T23:18:34.610Z",
+      "showInBridge": false,
+      "chainType": "evm",
+      "logoUri": "",
+      "sponsorDestinationFee": false
+    },
+    {
+      "id": "polygon-pos",
+      "name": "Polygon PoS",
+      "shortName": "Polygon",
+      "chainId": 137,
+      "rpcUrl": "https://polygon-bor-rpc.publicnode.com",
+      "explorerUrl": "https://polygonscan.com",
+      "nativeCurrency": {
+        "name": "POL",
+        "symbol": "POL",
+        "decimals": 18
+      },
+      "bridgeVaultAddress": "",
+      "wrappedTokenSupport": true,
+      "isTestnet": false,
+      "active": true,
+      "updatedAt": "2026-11-21T01:58:57.836Z"
+    },
+    {
+      "id": "bnb-smart-chain",
+      "name": "BNB Smart Chain",
+      "shortName": "BNB Chain",
+      "chainId": 56,
+      "rpcUrl": "https://bsc-rpc.publicnode.com",
+      "explorerUrl": "https://bscscan.com",
+      "nativeCurrency": {
+        "name": "BNB",
+        "symbol": "BNB",
+        "decimals": 18
+      },
+      "bridgeVaultAddress": "",
+      "wrappedTokenSupport": true,
+      "isTestnet": false,
+      "active": true,
+      "updatedAt": "2026-12-10T12:29:51.191Z",
+      "showInBridge": false,
+      "chainType": "evm",
+      "logoUri": "",
+      "sponsorDestinationFee": false
+    },
+    {
+      "id": "arbitrum-one",
+      "name": "Arbitrum One",
+      "shortName": "Arbitrum",
+      "chainId": 42161,
+      "rpcUrl": "https://arbitrum-one-rpc.publicnode.com",
+      "explorerUrl": "https://arbiscan.io",
+      "nativeCurrency": {
+        "name": "Ether",
+        "symbol": "ETH",
+        "decimals": 18
+      },
+      "bridgeVaultAddress": "",
+      "wrappedTokenSupport": true,
+      "isTestnet": false,
+      "active": true,
+      "updatedAt": "2026-11-23T23:18:47.044Z",
+      "showInBridge": false,
+      "chainType": "evm",
+      "logoUri": "",
+      "sponsorDestinationFee": false
+    },
+    {
+      "id": "optimism-mainnet",
+      "name": "OP Mainnet",
+      "shortName": "Optimism",
+      "chainId": 10,
+      "rpcUrl": "https://optimism-rpc.publicnode.com",
+      "explorerUrl": "https://optimistic.etherscan.io",
+      "nativeCurrency": {
+        "name": "Ether",
+        "symbol": "ETH",
+        "decimals": 18
+      },
+      "bridgeVaultAddress": "",
+      "wrappedTokenSupport": true,
+      "isTestnet": false,
+      "active": true,
+      "updatedAt": "2026-12-10T12:29:48.259Z",
+      "showInBridge": false,
+      "chainType": "evm",
+      "logoUri": "",
+      "sponsorDestinationFee": false
+    },
+    {
+      "id": "base-mainnet",
+      "name": "Base",
+      "shortName": "Base",
+      "chainId": 8453,
+      "rpcUrl": "https://base-rpc.publicnode.com",
+      "explorerUrl": "https://basescan.org",
+      "nativeCurrency": {
+        "name": "Ether",
+        "symbol": "ETH",
+        "decimals": 18
+      },
+      "bridgeVaultAddress": "",
+      "wrappedTokenSupport": true,
+      "isTestnet": false,
+      "active": true,
+      "updatedAt": "2026-11-23T23:18:51.855Z",
+      "showInBridge": false,
+      "chainType": "evm",
+      "logoUri": "",
+      "sponsorDestinationFee": false
+    },
+    {
+      "id": "avalanche-c-chain",
+      "name": "Avalanche C-Chain",
+      "shortName": "Avalanche",
+      "chainId": 43114,
+      "rpcUrl": "https://avalanche-c-chain-rpc.publicnode.com",
+      "explorerUrl": "https://snowtrace.io",
+      "nativeCurrency": {
+        "name": "Avalanche",
+        "symbol": "AVAX",
+        "decimals": 18
+      },
+      "bridgeVaultAddress": "",
+      "wrappedTokenSupport": true,
+      "isTestnet": false,
+      "active": true,
+      "updatedAt": "2026-12-10T12:29:45.723Z",
+      "showInBridge": false,
+      "chainType": "evm",
+      "logoUri": "",
+      "sponsorDestinationFee": false
+    },
+    {
+      "id": "ethereum-sepolia",
+      "name": "Ethereum Sepolia",
+      "shortName": "Sepolia",
+      "chainId": 11155111,
+      "rpcUrl": "https://ethereum-sepolia-rpc.publicnode.com",
+      "explorerUrl": "https://sepolia.etherscan.io",
+      "nativeCurrency": {
+        "name": "Sepolia Ether",
+        "symbol": "ETH",
+        "decimals": 18
+      },
+      "bridgeVaultAddress": "",
+      "wrappedTokenSupport": true,
+      "isTestnet": true,
+      "active": true,
+      "updatedAt": "2026-11-23T23:18:54.986Z",
+      "showInBridge": false,
+      "chainType": "evm",
+      "logoUri": "",
+      "sponsorDestinationFee": false
+    },
+    {
+      "id": "blessing-797966",
+      "name": "Blessing",
+      "shortName": "Bless",
+      "chainId": 797966,
+      "rpcUrl": "http://192.168.100.42:3000/api/rpc/aurora/797966",
+      "explorerUrl": "http://192.168.100.42:3000/?explorer=797966",
+      "nativeCurrency": {
+        "name": "Bless",
+        "symbol": "BLESS",
+        "decimals": 18
+      },
+      "bridgeVaultAddress": "",
+      "logoUri": "https://amaranth-gothic-carp-349.mypinata.cloud/ipfs/bafybeibde42bpy5sk6d6dfx7zl4ytca4zq7eglywcdaqdnk3qw3hky6ptq",
+      "wrappedTokenSupport": true,
+      "isTestnet": false,
+      "active": true,
+      "updatedAt": "2026-12-10T12:29:33.465Z",
+      "sponsorDestinationFee": true,
+      "chainType": "evm",
+      "showInBridge": false
+    },
+    {
+      "id": "tuxachain-1313161955",
+      "name": "TuxaChain",
+      "shortName": "TuxaChain",
+      "chainId": 1313161955,
+      "rpcUrl": "https://0x4e4542e3.rpc.aurora-cloud.dev",
+      "explorerUrl": "https://0x4e4542e3.explorer.aurora-cloud.dev",
+      "nativeCurrency": {
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "decimals": 18
+      },
+      "bridgeVaultAddress": "",
+      "logoUri": "",
+      "wrappedTokenSupport": true,
+      "showInBridge": false,
+      "isTestnet": false,
+      "active": true,
+      "updatedAt": "2026-12-10T12:29:37.297Z",
+      "chainType": "evm",
+      "sponsorDestinationFee": false
+    },
+    {
+      "id": "solana-mainnet",
+      "name": "Solana Mainnet",
+      "shortName": "Solana",
+      "chainId": 101,
+      "chainType": "solana",
+      "rpcUrl": "https://api.mainnet-beta.solana.com",
+      "explorerUrl": "https://solscan.io",
+      "nativeCurrency": {
+        "name": "Solana",
+        "symbol": "SOL",
+        "decimals": 9
+      },
+      "bridgeVaultAddress": "",
+      "wrappedTokenSupport": true,
+      "showInBridge": false,
+      "isTestnet": false,
+      "active": true,
+      "updatedAt": "2026-11-24T00:04:17.727Z",
+      "logoUri": "",
+      "sponsorDestinationFee": false
+    },
+    {
+      "id": "aurora-mainnet-1313161554",
+      "name": "Aurora Mainnet",
+      "shortName": "AURORA",
+      "chainId": 1313161554,
+      "chainType": "evm",
+      "rpcUrl": "https://Auroramainnetmainnet.aurora.dev",
+      "explorerUrl": "https:explorer.aurora.dev",
+      "nativeCurrency": {
+        "name": "Ether",
+        "symbol": "ETH",
+        "decimals": 18
+      },
+      "bridgeVaultAddress": "",
+      "logoUri": "",
+      "wrappedTokenSupport": true,
+      "showInBridge": false,
+      "sponsorDestinationFee": false,
+      "isTestnet": false,
+      "active": true,
+      "updatedAt": "2026-12-10T12:29:43.023Z"
+    },
+    {
+      "id": "expanse-network-2",
+      "name": "Expanse Network",
+      "shortName": "Expanse Network",
+      "chainId": 2,
+      "chainType": "evm",
+      "rpcUrl": "https://node.eggs.cool",
+      "explorerUrl": "https://explorer.expanse.tech",
+      "nativeCurrency": {
+        "name": "Expanse",
+        "symbol": "EXP",
+        "decimals": 18
+      },
+      "bridgeVaultAddress": "",
+      "logoUri": "https://amaranth-gothic-carp-349.mypinata.cloud/ipfs/bafkreih6qwgrwko266tlemmy67zft3s46h2blq2hnwec2w25gdaci7g54y",
+      "wrappedTokenSupport": true,
+      "showInBridge": true,
+      "sponsorDestinationFee": false,
+      "isTestnet": false,
+      "active": true,
+      "updatedAt": "2026-12-09T04:06:06.521Z"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "9cZ4VWzHibVU9F1LVHW9W23VH4LuLQVdApqMoGo8DYLo": {
+    "mintAddress": "9cZ4VWzHibVU9F1LVHW9W23VH4LuLQVdApqMoGo8DYLo",
+    "name": "Saving",
+    "symbol": "SVIS",
+    "description": "Token de prueba",
+    "image": "https://amaranth-gothic-carp-349.mypinata.cloud/ipfs/QmaqESH5kqZSb7YvydjcaAKp6SvyGyhmLpMd4xxVCJe1Zo",
+    "createdAt": "2026-11-22T03:29:33.939Z"
+  },
+  "3pUi4hQABwUJFcPjvVn1h3CEgq2aaactCRbjijhehREz": {
+    "mintAddress": "3pUi4hQABwUJFcPjvVn1h3CEgq2aaactCRbjijhehREz",
+    "name": "Saving",
+    "symbol": "SVIS",
+    "description": "Saving (SVIS) on Solana",
+    "image": "https://amaranth-gothic-carp-349.mypinata.cloud/ipfs/QmaqESH5kqZSb7YvydjcaAKp6SvyGyhmLpMd4xxVCJe1Zo",
+    "createdAt": "2026-11-22T03:29:57.892Z"
+  },
+  "9fd4xkiVYKNBxy7gFJEHfea413gDbCwVnP1yyd3Yk8s3": {
+    "mintAddress": "9fd4xkiVYKNBxy7gFJEHfea413gDbCwVnP1yyd3Yk8s3",
+    "name": "Saving",
+    "symbol": "SVIS",
+    "description": "Saving (SVIS) on Solana",
+    "image": "https://amaranth-gothic-carp-349.mypinata.cloud/ipfs/QmaqESH5kqZSb7YvydjcaAKp6SvyGyhmLpMd4xxVCJe1Zo",
+    "createdAt": "2026-11-22T03:30:46.120Z"
+  },
+  "AtDG51bMNQC5WF2wCcaYCAMtTz7XLYyuZ6kXUCVw1hEy": {
+    "mintAddress": "AtDG51bMNQC5WF2wCcaYCAMtTz7XLYyuZ6kXUCVw1hEy",
+    "name": "Saving",
+    "symbol": "SVIS",
+    "description": "Saving (SVIS) on Solana",
+    "image": "https://amaranth-gothic-carp-349.mypinata.cloud/ipfs/QmaqESH5kqZSb7YvydjcaAKp6SvyGyhmLpMd4xxVCJe1Zo",
+    "createdAt": "2026-11-22T04:00:31.862Z"
+  },
+  "6uSJBP71WeVb28vXjeHLsuxRZbAeAu3Ev6Eq5dCmriB2": {
+    "mintAddress": "6uSJBP71WeVb28vXjeHLsuxRZbAeAu3Ev6Eq5dCmriB2",
+    "name": "Saving",
+    "symbol": "SVIS",
+    "description": "Saving (SVIS) on Solana",
+    "image": "https://amaranth-gothic-carp-349.mypinata.cloud/ipfs/QmaqESH5kqZSb7YvydjcaAKp6SvyGyhmLpMd4xxVCJe1Zo",
+    "createdAt": "2026-11-22T15:56:45.155Z"
+  },
+  "2E6pdUfqXAfYcwfmzjduicsBj4tJTaw9Shzg4ACufqn6": {
+    "mintAddress": "2E6pdUfqXAfYcwfmzjduicsBj4tJTaw9Shzg4ACufqn6",
+    "name": "Saving",
+    "symbol": "SVIS",
+    "description": "Saving (SVIS) on Solana",
+    "image": "https://amaranth-gothic-carp-349.mypinata.cloud/ipfs/QmaqESH5kqZSb7YvydjcaAKp6SvyGyhmLpMd4xxVCJe1Zo",
+    "createdAt": "2026-11-24T00:02:03.238Z"
+  }
+}

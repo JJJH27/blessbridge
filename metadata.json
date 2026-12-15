@@ -1,0 +1,6 @@
+{
+  "name": "TerraBridge",
+  "description": "Puente blockchain descentralizado EVM, creador de tokens ERC-20, despliegue de contratos inteligentes, tokens wrapped 1:1 y auditoría de seguridad en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

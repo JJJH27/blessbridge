@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "sealed": true,
+  "encryption": "AES-256-GCM + HMAC-SHA256",
+  "publicAddress": "GeqrQQhdR7REKTs4CJctfTHfX82roXya8VenUFMMCcbk",
+  "payload": {
+    "algorithm": "aes-256-gcm",
+    "iv": "5efad6889a22daa27b335cbd",
+    "authTag": "7613355d22d7caf2d083a38a64ba79e0",
+    "ciphertext": "8df8aeac39062c50742f8f7c182dd6165a37dac3fbf61cd8a2478b489c6e6415674ed1b7b2f35f721e750d724c8d4c09c0e5e0a7036ee3128d2bd715c087dcd461d40759dfba7d8043ecc82172954066165b48a5acb2432c116b9b4288aa31e38f9ade3c2e47251acf4b93138df498b7959fb3f799982db25ec9e95acd5e6d27432a1f8e0d903d272ffcbd4c2982f2f2048d366376482b9573abb0a6ef9da6d9965ae89edcdea846207d0e446dac0ca1e326c711a7ed9b76ddb8d26f9eae43b49c6fec57af321f9fa936a88ba1d40879126caa6857d1e9c3ba61251f7fa297a5442e0db81c826f410b1bb36728e22cb88aef268f60c52f5513fa",
+    "integrityMac": "702aad66329e64df909acb2da30502e1e85cb684d398c31f32f3d63eed5c81b4"
+  }
+}
